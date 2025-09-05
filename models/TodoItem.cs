@@ -1,0 +1,10 @@
+namespace TodoApi.Models;
+
+public class TodoItem
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = null!;
+    public bool IsDone { get; set; }
+    public DateTime? DueDate { get; set; }
+    public int? Priority { get; set; }
+}
